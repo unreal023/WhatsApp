@@ -1,0 +1,9 @@
+type: storage_DCL
+osVersion: google/tegu/tegu:16/BP4A.251205.006.E1/2025122500:user/release-keys
+package: com.whatsapp:253776000, targetSdk 35
+
+package: com.whatsapp:253776000
+
+DCL denial type: DENY_EXECUTE_APP_DATA_FILE
+thread: com.whatsapp
+targetPath: /data/data/com.whatsapp/files/decompressed/libs.spo/libfortify.so
